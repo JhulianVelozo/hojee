@@ -4,32 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Que dia é hoje?</title>
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
     <style>
-        body {
-            font-family: comic sans, cursive, sans-serif;
-            text-align: center;
-            margin-top: 50px;
-            background-color: #333;
-        }
+    body {
+        font-family: "Comic Sans MS", cursive, sans-serif;
+        text-align: center;
+        margin-top: 50px;
+        background-color: #333;
+        color: white;
+    }
 
-        .img {
-            width: flex;
-            height: flex;
-            align-items: center;
-            background-image: url('');
-            background-size: cover;
-            margin: 0 auto;
-        }
-        </style>
+    .img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20px auto;
+    }
+
+    .video {
+        width: 650px;
+    }
+
+    #botaum {
+        font-family: "Comic Sans MS", cursive, sans-serif;
+        font-size: 16px;
+
+        padding: 8px 16px;
+
+        background-color: #555;
+        color: white;
+
+        border: 2px solid #888;
+        border-radius: 5px;
+
+        cursor: pointer;
+    }
+
+    #botaum:hover {
+        background-color: #666;
+    }
+
+    #botaum:active {
+        background-color: #444;
+    }
+</style>
 </head>
 <body>
-    <div>
+    <div class="content">
         <h1>Kirky</h1>
-    <div class="img">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/2AlbxG0d9Yg?autoplay=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-    </div>
+        <div class="img">
+            <video id="gif" autoplay loop playsinline class="video"></video>
+        </div>
+            <button id="botaum">Clica em mim man</button>
     </div>
     
 </body>
